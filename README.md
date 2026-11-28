@@ -24,13 +24,9 @@ analysis of SmartCentres REIT and its industry peers.
 - Statistics Canada
 
 ## Repository Structure
-- `data/raw/`: Original source datasets and reports.
-- `data/processed/`: Cleaned and validated datasets.
-- `data/integrated/database_ready/`: Six relational datasets for MySQL.
-- `data/integrated/analysis/`: Integrated analytical datasets.
-- `data/integrated/validation/`: Data quality validation reports.
-- `notebooks/`: Python acquisition, cleaning, validation, and integration notebooks.
-- `database/`: MySQL schema, data import scripts, validation scripts, ERD, and database documentation.
+- `database/investment_analysis.sql`: Complete SQL investment analysis containing 24 analytical queries.
+- `analysis/results/`: Ten exported SQL analytical result datasets.
+- `analysis/README.md`: SQL analysis methodology, findings, and limitations.
 
 
 
@@ -46,7 +42,12 @@ analysis of SmartCentres REIT and its industry peers.
 - Database design and ERD development completed.
 - MySQL implementation and data import completed.
 - Database structural and integrity validation completed.
-- SQL-based investment analysis pending.
+- SQL-based investment analysis completed (24 analytical queries).
+- Ten selected SQL analysis results exported.
+- Full CSV-to-database value reconciliation pending.
+- Fresh database reproduction testing pending.
+- Data visualization and dashboard development pending.
+- Final report and presentation pending.
 
 ### Database Design and Implementation
 
@@ -107,16 +108,45 @@ for MySQL implementation.
 - Full CSV-to-database value reconciliation and fresh
   database reproduction testing remain pending.
   
+## SQL Investment Analysis
+
+A total of 24 analytical SQL queries were developed to evaluate SmartCentres REIT and its industry peers across six analytical areas.
+
+| Analysis Area | Queries | Status |
+|---|---|---|
+| Database Overview | 1–3 | Completed |
+| Financial Performance | 4–9 | Completed |
+| Peer Comparison | 10–12 | Completed |
+| Market Performance and Risk | 13–18 | Completed |
+| Macroeconomic Analysis | 19–23 | Completed |
+| Integrated Investment Assessment | 24 | Completed |
+
+### Key Findings
+
+- SmartCentres achieved the highest cumulative investment return of 29.77% and annualized return of 7.22% among the three REITs during the study period.
+- SmartCentres recorded the lowest annualized volatility among the three REITs at 15.12%.
+- SmartCentres outperformed the XRE industry benchmark by 17.62 percentage points in cumulative investment returns.
+- Choice Properties demonstrated stronger annual rental income margins and a lower book debt-to-assets ratio in 2025.
+- RioCan demonstrated a lower AFFO payout ratio and lower valuation multiples.
+- Canadian government bond yield changes exhibited negative correlations with REIT investment returns.
+- Retail sales growth demonstrated limited contemporaneous linear correlation with REIT investment returns.
+
+These findings are based on historical observations and do not establish causal relationships or guarantee future investment performance.
+
+### Analysis Resources
+
+- [SQL Analysis Script](database/investment_analysis.sql)
+- [Analysis Documentation](analysis/README.md)
+- [Exported Analysis Results](analysis/results/)
+
 ## Next Steps
 
 - Complete CSV-to-database value reconciliation.
-- Test database reproducibility in a fresh environment.
-- Conduct SQL-based financial performance analysis.
-- Compare SmartCentres with RioCan and Choice Properties.
-- Analyze market performance and investment risk.
-- Evaluate macroeconomic relationships with REIT performance.
-- Develop data visualizations and investment insights.
-- Prepare the final report and presentation.
+- Conduct fresh database reproduction testing.
+- Develop financial and investment performance visualizations.
+- Create an integrated analytical dashboard.
+- Finalize investment assessment and recommendations.
+- Prepare the final project report and presentation.
 
 
 
