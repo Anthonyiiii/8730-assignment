@@ -24,6 +24,14 @@ analysis of SmartCentres REIT and its industry peers.
 - Statistics Canada
 
 ## Repository Structure
+
+- `data/raw/`: Original source datasets and financial reports.
+- `data/processed/`: Cleaned, standardized, and validated datasets.
+- `data/integrated/database_ready/`: Six relational datasets for MySQL implementation.
+- `data/integrated/analysis/`: Integrated analytical datasets.
+- `data/integrated/validation/`: Data quality validation reports.
+- `notebooks/`: Python data acquisition, cleaning, validation, and integration notebooks.
+- `database/`: MySQL schema, ERD, data import, validation, and analytical SQL scripts.
 - `database/investment_analysis.sql`: Complete SQL investment analysis containing 24 analytical queries.
 - `analysis/results/`: Ten exported SQL analytical result datasets.
 - `analysis/README.md`: SQL analysis methodology, findings, and limitations.
