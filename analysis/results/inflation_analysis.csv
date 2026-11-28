@@ -1,0 +1,5 @@
+security_name,ticker,observations,avg_monthly_return_pct,avg_inflation_yoy_pct,inflation_yoy_correlation,inflation_mom_correlation
+RioCan,REI-UN.TO,44,0.3639,2.70,-0.2484,-0.053
+SmartCentres,SRU-UN.TO,44,0.5702,2.70,-0.2359,-0.0855
+"REIT Benchmark",XRE.TO,44,0.1491,2.70,-0.1595,-0.0755
+"Choice Properties",CHP-UN.TO,44,0.5092,2.70,-0.1471,-0.0263

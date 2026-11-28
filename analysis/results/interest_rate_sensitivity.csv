@@ -1,0 +1,5 @@
+security_name,ticker,observations,policy_rate_correlation,bond_5y_correlation,bond_10y_correlation
+"REIT Benchmark",XRE.TO,932,0.0218,-0.2886,-0.3163
+SmartCentres,SRU-UN.TO,932,0.0058,-0.2732,-0.3003
+"Choice Properties",CHP-UN.TO,932,0.014,-0.2602,-0.2856
+RioCan,REI-UN.TO,932,0.0004,-0.2318,-0.2632

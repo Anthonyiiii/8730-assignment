@@ -1,0 +1,4 @@
+security_name,ticker,observations,cumulative_excess_return_pp,annualized_excess_return_pp,beta,correlation,tracking_error_pct,information_ratio
+SmartCentres,SRU-UN.TO,940,17.62,4.1,0.8797,0.8792,7.43,0.5268
+RioCan,REI-UN.TO,940,10.08,2.4,1.0122,0.8622,8.99,0.3047
+"Choice Properties",CHP-UN.TO,940,9.47,2.26,0.8369,0.788,10.18,0.2275

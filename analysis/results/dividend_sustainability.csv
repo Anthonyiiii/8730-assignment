@@ -1,0 +1,10 @@
+security_name,fiscal_year,ffo_per_unit,affo_per_unit,distributions_per_unit,affo_payout_ratio_pct,payout_assessment
+"Choice Properties",2023,1.0030,0.8270,0.7490,90.50,"Limited Buffer"
+"Choice Properties",2024,1.0320,0.8640,0.7580,87.80,"Greater Buffer"
+"Choice Properties",2025,1.0690,0.8730,0.7680,88.00,"Greater Buffer"
+RioCan,2023,1.7700,1.5300,NULL,70.00,"Greater Buffer"
+RioCan,2024,1.7800,1.5200,NULL,72.80,"Greater Buffer"
+RioCan,2025,1.8700,1.6000,NULL,71.90,"Greater Buffer"
+SmartCentres,2023,2.2300,1.9700,1.8500,93.00,"Limited Buffer"
+SmartCentres,2024,2.2300,1.9900,1.8500,91.70,"Limited Buffer"
+SmartCentres,2025,2.2700,2.0300,NULL,89.20,"Greater Buffer"
