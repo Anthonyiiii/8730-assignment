@@ -9,7 +9,7 @@ The dashboard integrates processed data from the project's MySQL database and pr
 
 ## 2. Dashboard File
 
-`SmartCentres Investment Analysis.pbix`
+[Smart_Centres_Investment_Analysis.pbix](./Smart_Centres_Investment_Analysis.pbix)
 
 The file contains the complete Power BI report, imported datasets, relational data model, DAX measures, and interactive visualizations.
 
