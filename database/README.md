@@ -60,6 +60,7 @@ Interest rates and monthly macroeconomic indicators are associated with market p
 | data_import_validation.sql | Database integrity and quality validation |
 | reit_investment_erd.png | Entity relationship diagram |
 | reit_investment_model.mwb | Editable MySQL Workbench model |
+| investment_analysis.sql | SQL-based financial, market, risk, valuation, and macroeconomic analysis |
 
 ## Database Setup
 
@@ -117,9 +118,48 @@ Adjust the paths if the local directory structure differs.
 - Monthly macroeconomic joins are intended for retrospective analysis and may introduce look-ahead bias if used for prediction without publication dates.
 
 ## Next Steps
+- Complete full CSV-to-database value reconciliation.
 
-- SQL-based financial performance analysis.
-- Peer comparison and industry benchmarking.
-- Market performance and risk analysis.
-- Macroeconomic impact analysis.
-- Data visualization and investment recommendations.
+- Test database reproduction using a fresh MySQL database.
+
+- Develop visualizations and dashboards based on SQL analysis results.
+
+- Finalize the integrated investment assessment and recommendations.
+
+- Prepare the final project report and presentation.
+
+## SQL Investment Analysis
+
+Following database implementation and integrity validation, 24 analytical SQL queries were developed to evaluate the financial and investment performance of SmartCentres REIT and its industry peers.
+
+The analytical queries are organized into six areas:
+
+- Database Overview
+- Financial Performance
+- Peer Comparison
+- Market Performance and Risk
+- Macroeconomic Analysis
+- Integrated Investment Assessment
+
+### Analysis Script
+
+[`investment_analysis.sql`](investment_analysis.sql)
+
+The script utilizes the six relational database tables to perform financial ratio calculations, historical return analysis, risk assessment, peer comparison, market valuation, and macroeconomic correlation analysis.
+
+### Execution Instructions
+
+1. Create the database using `schema.sql`.
+2. Import the database-ready datasets using `data_import.sql`.
+3. Validate database integrity using `data_import_validation.sql`.
+4. Execute the analytical queries in `investment_analysis.sql`.
+
+### Analysis Outputs
+
+Ten selected analytical result tables have been exported in CSV format to support data visualization and final report development.
+
+For detailed analytical methodology, investment findings, and limitations, see the [SQL Analysis Documentation](../analysis/README.md).
+
+The exported results are available in the [Analysis Results Directory](../analysis/results/).
+
+Full CSV-to-database value reconciliation and fresh database reproduction testing remain pending.

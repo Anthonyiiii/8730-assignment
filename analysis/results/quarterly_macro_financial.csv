@@ -1,0 +1,10 @@
+security_name,fiscal_year,fiscal_quarter,rental_revenue,net_rental_income,rental_margin_pct,avg_inflation_yoy_pct,avg_retail_sales_yoy_pct,quarterly_retail_sales_cad_million
+"Choice Properties",2026,1,361.19,256.10,70.90,2.15,2.95,216431.00
+"Choice Properties",2026,2,361.33,256.03,70.86,2.95,5.02,221172.00
+"Choice Properties",2026,3,366.33,267.99,73.16,3.05,6.04,223716.00
+RioCan,2026,1,308.26,180.30,58.49,2.15,2.95,216431.00
+RioCan,2026,2,296.80,186.01,62.67,2.95,5.02,221172.00
+RioCan,2026,3,300.24,187.41,62.42,3.05,6.04,223716.00
+SmartCentres,2026,1,231.84,137.69,59.39,2.15,2.95,216431.00
+SmartCentres,2026,2,225.96,139.94,61.93,2.95,5.02,221172.00
+SmartCentres,2026,3,220.66,141.85,64.28,3.05,6.04,223716.00
