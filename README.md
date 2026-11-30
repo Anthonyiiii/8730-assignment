@@ -227,6 +227,9 @@ Market indicators reflect the latest available observations through September 30
 
 - [Power BI Investment Dashboard](dashboard/Smart_Centres_Investment_Analysis.pbix)
 - [Dashboard Documentation](dashboard/README.md)
+- [Dashboard Visual Previews](dashboard/README.md#14-dashboard-screenshots)
+- [Dashboard Screenshots Directory](dashboard/screenshots/)
+
 
 The dashboard can be downloaded and opened using Microsoft Power BI Desktop. An active MySQL connection is not required to view the imported data, but is required to refresh the underlying datasets.
 
