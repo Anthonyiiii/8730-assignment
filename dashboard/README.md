@@ -151,3 +151,29 @@ The following validation activities were completed:
 - Group: 2
 - Term: Fall 2026
 - Project: SmartCentres REIT Data Pipeline and Investment Analysis
+
+## 14. Dashboard Screenshots
+
+The following screenshots provide a visual preview of the five interactive Power BI report pages.
+
+### 1. Investment Overview
+
+![Investment Overview](screenshots/01_Investment_Overview.png)
+
+### 2. Financial Performance
+
+![Financial Performance](screenshots/02_Financial_Performance.png)
+
+### 3. Stock & Dividend Performance
+
+![Stock and Dividend Performance](screenshots/03_Stock_Dividend_Performance.png)
+
+### 4. Competitive Analysis
+
+![Competitive Analysis](screenshots/04_Competitive_Analysis.png)
+
+### 5. Economic Environment & Risks
+
+![Economic Environment and Risks](screenshots/05_Economic_Environment.png)
+
+For interactive exploration, download the [Power BI Investment Dashboard](./Smart_Centres_Investment_Analysis.pbix) and open it using Microsoft Power BI Desktop.
