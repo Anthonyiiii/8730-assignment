@@ -1,0 +1,46 @@
+# Python cache
+_pycache_/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Credentials and configuration
+.env
+.env.*
+!.env.example
+credentials.json
+secrets.json
+config.local.ini
+config.local.json
+
+# Temporary files and logs
+*.log
+*.tmp
+*.temp
+*.bak
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Power BI local cache
+**/.pbi/cache.abf
+**/.pbi/localSettings.json
+
+# Testing and build files
+.pytest_cache/
+.coverage
+build/
+dist/
+*.egg-info/
